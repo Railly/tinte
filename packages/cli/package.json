@@ -12,7 +12,7 @@
     "dev": "tsx src/cli.ts",
     "build": "tsup",
     "prepublishOnly": "npm run build",
-    "test": "node dist/cli.js --help"
+    "test": "bun test"
   },
   "keywords": [
     "vscode",
